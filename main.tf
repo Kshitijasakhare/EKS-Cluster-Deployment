@@ -79,7 +79,7 @@ resource "aws_eks_node_group" "ng" {
     aws_subnet.sub2.id
   ]
 
-  instance_types = ["t3.medium"]
+  instance_type = "m7i-flex.large"
 
   scaling_config {
     desired_size = 2
