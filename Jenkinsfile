@@ -12,7 +12,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/Kshitijasakhare/EKS-Cluster-Deployment.git'
+                git branch: 'main',
+            url: 'https://github.com/Kshitijasakhare/EKS-Cluster-Deployment.git'
             }
         }
     
